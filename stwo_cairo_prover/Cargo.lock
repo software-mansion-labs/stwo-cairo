@@ -744,7 +744,7 @@ dependencies = [
  "cairo-lang-sierra-generator",
  "cairo-lang-sierra-to-casm",
  "cairo-lang-utils",
- "cairo-vm",
+ "cairo-vm 3.2.0",
  "itertools 0.14.0",
  "salsa",
  "serde",
@@ -917,7 +917,7 @@ dependencies = [
  "cairo-lang-sierra-to-casm",
  "cairo-lang-sierra-type-size",
  "cairo-lang-utils",
- "cairo-vm",
+ "cairo-vm 3.2.0",
  "itertools 0.14.0",
  "thiserror",
 ]
@@ -939,7 +939,7 @@ dependencies = [
  "cairo-lang-sierra-to-casm",
  "cairo-lang-starknet",
  "cairo-lang-utils",
- "cairo-vm",
+ "cairo-vm 3.2.0",
  "clap",
  "itertools 0.14.0",
  "keccak",
@@ -1221,6 +1221,36 @@ name = "cairo-vm"
 version = "3.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "38fb2559063ab5f35c1596b6b79a8a18809306a419a3cbd141c2149639386da9"
+dependencies = [
+ "anyhow",
+ "bitvec",
+ "generic-array",
+ "indoc",
+ "keccak",
+ "lazy_static",
+ "nom",
+ "num-bigint",
+ "num-integer",
+ "num-prime",
+ "num-traits",
+ "rand 0.8.5",
+ "rust_decimal",
+ "serde",
+ "serde_json",
+ "sha2",
+ "sha3",
+ "starknet-crypto 0.8.1",
+ "starknet-types-core",
+ "thiserror",
+ "tracing",
+ "zip",
+]
+
+[[package]]
+name = "cairo-vm"
+version = "4.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "48f446081a0d89517067597db438c04d1a97b58c77f26d665dca55f63e3635df"
 dependencies = [
  "anyhow",
  "bitvec",
@@ -3430,7 +3460,7 @@ dependencies = [
  "bincode 2.0.1",
  "bytemuck",
  "cairo-lang-casm",
- "cairo-vm",
+ "cairo-vm 4.0.0",
  "clap",
  "crypto-bigint",
  "dashmap",
@@ -3479,7 +3509,7 @@ dependencies = [
  "cairo-lang-executable",
  "cairo-lang-runner",
  "cairo-lang-utils",
- "cairo-vm",
+ "cairo-vm 4.0.0",
  "clap",
  "log",
  "num-bigint",
@@ -3505,7 +3535,7 @@ dependencies = [
  "anyhow",
  "bytemuck",
  "cairo-air",
- "cairo-vm",
+ "cairo-vm 4.0.0",
  "dashmap",
  "generic-tests",
  "getrandom 0.2.17",
